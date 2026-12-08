@@ -95,10 +95,10 @@ android-automation/
 
 ## Running the Tests
 
-1. Clone this repository and enter `android-automation`:
+1. Clone this repository and enter the project directory:
    ```bash
-   git clone <your-android-automation-repo-url>
-   cd android-automation
+   git clone https://github.com/Bertonare/android-automation-test.git
+   cd android-automation-test
    ```
 
 2. Run the full suite (auto-detects the connected single physical device):
